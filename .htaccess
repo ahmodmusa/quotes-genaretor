@@ -1,0 +1,8 @@
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
+DirectoryIndex index.php index.html index.htm
+<IfModule mod_dir.c>
+    DirectoryIndex index.php
+</IfModule>
+Options -Indexes
